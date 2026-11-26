@@ -12,8 +12,8 @@ from pathlib import Path
 
 SCENE = (
     'Our daughter "helped" cook dinner by eating half the cheese straight '
-    "from the bag, so the recipe still says serves four \u2014 but Dad sets "
-    "three plates now and calls it a family tradition."
+    "from the bag, and Dad sets three plates now. The recipe still says "
+    "serves four, but the missing serving is a family tradition."
 )
 
 
